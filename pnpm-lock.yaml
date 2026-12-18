@@ -192,8 +192,8 @@ importers:
   .:
     dependencies:
       forma-embedded-view-sdk:
-        specifier: ^0.93.0
-        version: 0.93.0
+        specifier: ^0.96.0
+        version: 0.96.0
       preact:
         specifier: ^10.19.1
         version: 10.29.8
@@ -838,8 +838,8 @@ packages:
   forma-elements@2.4.0:
     resolution: {integrity: sha512-XKIKRiWX+Bu7plD7SbLaDWSvZ4B7dy2fzczVAKV+gp30Fwmn8t1dk7wqkgslKf2OK4yv95SUJvTmYJA9mq7X+g==}
 
-  forma-embedded-view-sdk@0.93.0:
-    resolution: {integrity: sha512-ccENYLQpWMgKMJdgtVXAQ/peUrbjTudKcsougZbRWtx10CJS1+l+G+uFs7yHEX88Dex8gma1O0hZemDyBngZHQ==}
+  forma-embedded-view-sdk@0.96.0:
+    resolution: {integrity: sha512-RqppP2FiOwoegORXbhQZC6ApaHeJmzNAcjyss5FfNiaFpn8d+YQp2bmNqqu4AP2WmTIAkv6C/zJjwJ41MxNZkA==}
     engines: {node: '>=16'}
 
   fsevents@2.3.3:
@@ -1600,7 +1600,7 @@ snapshots:
     dependencies:
       '@types/geojson': 7946.0.16
 
-  forma-embedded-view-sdk@0.93.0:
+  forma-embedded-view-sdk@0.96.0:
     dependencies:
       '@types/geojson': 7946.0.16
       forma-elements: 2.4.0
